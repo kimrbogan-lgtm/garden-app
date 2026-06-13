@@ -1,14 +1,15 @@
 // Hardcoded values for the season and plant type
-let season = "summer"; // TODO: Replace with prompt() to allow user interaction.
-let plantType = "flower"; // TODO: Replace with prompt() to allow user interaction.
+let Season = prompt("Enter a season:").toLowerCase();
+let plantType = prompt("Enter a plant type:").toLowerCase(); 
 
 // Variable to hold gardening advice
 let advice = "";
+let suggest = "";
 
 // Determine advice based on the season
-if (season === "summer") {
+if (Season === "summer") {
     advice += "Water your plants regularly and provide some shade.\n";
-} else if (season === "winter") {
+} else if (Season === "winter") {
     advice += "Protect your plants from frost with covers.\n";
 } else {
     advice += "No advice for this season.\n";
@@ -23,8 +24,19 @@ if (plantType === "flower") {
     advice += "No advice for this type of plant.";
 }
 
+// Suggest plants that thrive in the given season
+if (Season === "summer") {
+    suggest += "Perennials, shrubs, and vines, can take the summer heat, but they do so with vibrant colors and stunning foliage.\n";
+} else if (Season === "winter") {
+    suggest += "Several plants thrive in winter gardens, providing beauty and interest even in the cold months. Some include; Violas, Camelia, Crocuses, and Winter Hardy Roses.\n";
+} else {
+    suggest += "No suggestions for this season.\n";
+}
+
+
 // Log the generated advice to the console
 console.log(advice);
+console.log(suggest);
 
 // TODO: Examples of possible features to add:
 // - Add detailed comments explaining each block of code.
